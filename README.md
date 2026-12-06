@@ -1,12 +1,10 @@
-[![Download the latest release](docs/img/download-button.png)](https://github.com/peter88213/nv_templates/raw/main/dist/nv_templates_v5.4.2.pyz)
-[![Changelog](docs/img/changelog-button.png)](docs/changelog.md)
-[![News/Feedback](docs/img/news-button.png)](https://github.com/peter88213/novelibre/discussions)
-[![Online help](docs/img/help-button.png)](https://peter88213.github.io/nvhelp-en/nv_templates/)
+[Home](https://peter88213.github.io/novelibre-en/) > nv_templates plugin
+
+---
 
 
-# ![T](icons/templates.png) nv_templates
 
-The [novelibre](https://github.com/peter88213/novelibre/) Python program helps authors organize novels.
+The [novelibre](https://peter88213.github.io/novelibre-en/) Python program helps authors organize novels.
 
 *nv_templates* is a plugin for managing Markdown "Story Templates".
 
@@ -26,7 +24,7 @@ In *novelibre*, you can define a narrative structure with *stages* on two differ
 
 ## Requirements
 
-- [novelibre](https://github.com/peter88213/novelibre/) version 5.63+
+- [novelibre](https://peter88213.github.io/novelibre-en/) version 5.63+
 
 ## Download and install
 
@@ -44,7 +42,8 @@ Download the latest release [nv_templates_v5.4.2.pyz](https://github.com/peter88
 - Launch *nv_templates_v5.4.2.pyz* by double-clicking (Windows desktop),
 - or execute `python nv_templates_v5.4.2.pyz` (Windows), resp. `python3 nv_templates_v5.4.2.pyz` (Linux) on the command line.
 
-> [!IMPORTANT]
+> **Important**
+>
 > Many web browsers recognize the download as an executable file and offer to open it immediately. 
 > This starts the installation under Windows.
 > 
