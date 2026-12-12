@@ -11,6 +11,7 @@
 - Refactored the code
 
 API: 5.63
+
 Based on novelibre 5.63.2
 
 
@@ -19,6 +20,7 @@ Based on novelibre 5.63.2
 - Using the menu methods provided with novelibre 5.44.
 
 API: 5.44
+
 Based on novelibre 5.44.3
 
 
@@ -27,6 +29,7 @@ Based on novelibre 5.44.3
 - Added icons.
 
 API: 5.18
+
 Based on novelibre 5.29.7 (5.30.0)
 
 
@@ -35,6 +38,7 @@ Based on novelibre 5.29.7 (5.30.0)
 - Refactored the code for better performance.
 
 API: 5.18
+
 Based on novelibre 5.19.1
 
 
@@ -43,6 +47,7 @@ Based on novelibre 5.19.1
 - Fix a bug where the **File > New > Create from template...** command cannot be properly aborted.
 
 API: 5.18
+
 Based on novelibre 5.18.0
 
 
@@ -51,6 +56,7 @@ Based on novelibre 5.18.0
 - Updated the messaging.
 
 API: 5.17
+
 Based on novelibre 5.17.0
 
 
@@ -64,6 +70,7 @@ Library update:
 - Refactor the code for better maintainability.
 
 API: 5.0
+
 Based on novelibre 5.0.28
 
 
@@ -126,43 +133,49 @@ Preparations for renaming the application:
 - Refactor the code for v2.0 API.
 - Change the installation directory in the setup script.
 
-Based on novxlib 1.1.0
 Compatibility: noveltree 2.0 API
+
+Based on novxlib 1.1.0
 
 ### Version 1.1.0
 
 - Re-structure the website; adjust links.
 
-Based on novxlib 1.1.0
 Compatibility: noveltree 1.8 API
+
+Based on novxlib 1.1.0
 
 ### Version 1.0.4
 
 - Switch the online help to https://peter88213.github.io/noveltree-help/.
 
-Based on novxlib 1.0.0
 Compatibility: noveltree 1.0 API
+
+Based on novxlib 1.0.0
 
 ### Version 1.0.3
 
 - Never disable the "Open folder" menu entry.
 
-Based on novxlib 1.0.0
 Compatibility: noveltree 1.0 API
+
+Based on novxlib 1.0.0
 
 ### Version 1.0.2
 
 - Fix a bug where the stage level is not set correctly.
 
-Based on novxlib 1.0.0
 Compatibility: noveltree 1.0 API
+
+Based on novxlib 1.0.0
 
 ### Version 1.0.1
 
 - Fix the plugin API version constant.
 
-Based on novxlib 1.0.0
 Compatibility: noveltree 1.0 API
+
+Based on novxlib 1.0.0
 
 ### Version 1.0.0
 
